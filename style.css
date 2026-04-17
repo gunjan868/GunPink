@@ -1,0 +1,71 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  padding: 0;
+  background: #fff0f5;
+  color: #333;
+}
+
+/* Header */
+header {
+  text-align: center;
+  background: linear-gradient(90deg, #ff69b4, #ffb6c1);
+  color: white;
+  padding: 40px 20px;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: center;
+  background: #fff;
+  padding: 10px;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #ff1493;
+  font-weight: bold;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero button {
+  padding: 10px 20px;
+  border: none;
+  background: #ff1493;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* Cards */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  width: 200px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #ff69b4;
+  color: white;
+}
